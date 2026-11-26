@@ -1,7 +1,7 @@
 # AKcelerateHQ — Business Automation Systems Portfolio
 
 **Kalpesh Attarde · AI Automation Engineer & Founder, AKcelerateHQ**  
-Mumbai, India · [AKcelerateHQ](https://akceleratehq.com) · [GitHub](https://github.com/kalpeshattarde)
+Mumbai, India · [AKcelerateHQ](https://www.akceleratehq.com/) · [GitHub](https://github.com/kalpeshattarde)
 
 > We build practical AI automation systems that reduce repetitive work, connect business tools, improve operational speed, and create more capacity for sales, service, and growth.
 
@@ -170,7 +170,7 @@ Where this README describes **how a system can save time or support revenue**, t
 
 ## Start a Project
 
-**Website:** [akceleratehq.com](https://akceleratehq.com)  
+**Website:** [akceleratehq.com](https://www.akceleratehq.com/)  
 **Email:** [akceleratehq@gmail.com](mailto:akceleratehq@gmail.com)  
 **WhatsApp:** [8208555380](https://wa.me/918208555380)
 

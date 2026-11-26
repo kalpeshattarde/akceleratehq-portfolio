@@ -19,7 +19,7 @@ This repository is a portfolio of n8n workflow exports and architecture examples
 
 ## Links
 
-- [AKcelerateHQ](https://akceleratehq.com)
+- [AKcelerateHQ](https://www.akceleratehq.com/)
 - [GitHub profile](https://github.com/kalpeshattarde)
 - [Services](SERVICES.md)
 - [Delivery approach](DELIVERY-APPROACH.md)
